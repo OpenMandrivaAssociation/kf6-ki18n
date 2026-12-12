@@ -28,6 +28,7 @@ BuildRequires: cmake(Qt6QmlTools)
 BuildRequires: cmake(Qt6Qml)
 BuildRequires: cmake(Qt6QmlCore)
 BuildRequires: cmake(Qt6GuiTools)
+BuildRequires: cmake(Qt6Quick)
 BuildRequires: cmake(Qt6QuickTest)
 BuildRequires: cmake(Qt6DBusTools)
 BuildRequires: doxygen
